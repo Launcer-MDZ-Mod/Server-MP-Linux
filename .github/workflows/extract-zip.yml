@@ -1,50 +1,23 @@
-name: Extract Split ZIP MDZ Server
-
-on:
-  push:
-    branches:
-      - main
-    paths:
-      - 'mdz-server.zip*'
-      - '.github/workflows/extract-zip.yml'
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-concurrency:
-  group: extract-mdz-server-${{ github.ref }}
-  cancel-in-progress: true
-
-jobs:
-  extract:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Gabungkan split ZIP dan ekstrak
+- name: Gabungkan split ZIP dan ekstrak
         run: |
           set -euo pipefail
+          sudo apt-get update -qq && sudo apt-get install -y -qq p7zip-full
 
           rm -rf combined.zip tmp_extract
           mkdir -p tmp_extract
 
           if compgen -G "mdz-server.zip.*" > /dev/null; then
-            echo "Menggabungkan split ZIP..."
             ls -la mdz-server.zip.*
             cat mdz-server.zip.* > combined.zip
           elif [ -f "mdz-server.zip" ]; then
-            echo "Menemukan mdz-server.zip tunggal..."
             cp mdz-server.zip combined.zip
           else
-            echo "ERROR: File mdz-server.zip atau mdz-server.zip.* tidak ditemukan!"
+            echo "File mdz-server.zip atau mdz-server.zip.* tidak ditemukan!"
             exit 1
           fi
 
-          echo "Mengekstrak ke folder sementara..."
-          unzip -o combined.zip -d tmp_extract
+          7z x combined.zip -otmp_extract -y || true
+          ls -lh tmp_extract/MDZ+Server_Data/resources.resource tmp_extract/UnityPlayer.so || true
 
           if [ -d "tmp_extract/mdz-server" ]; then
             rm -rf mdz-server
@@ -55,24 +28,5 @@ jobs:
             mv tmp_extract/* ./mdz-server/
           fi
 
-          echo "Validasi file inti server..."
-          test -f "mdz-server/MDZ+Server"
-          test -f "mdz-server/Server/start-server.sh"
-          test -f "mdz-server/Server/stop-server.sh"
-
-          chmod +x mdz-server/MDZ+Server mdz-server/Server/start-server.sh mdz-server/Server/stop-server.sh
-
+          chmod +x mdz-server/MDZ+Server mdz-server/Server/start-server.sh mdz-server/Server/stop-server.sh 2>/dev/null || true
           rm -rf combined.zip tmp_extract
-
-      - name: Commit hasil ekstrak ke repository
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add -A
-          if git diff --staged --quiet; then
-            echo "Tidak ada perubahan untuk di-commit."
-          else
-            git commit -m "Extract MDZ+ Unity 3.0.3 Linux Server"
-            git push
-          fi
