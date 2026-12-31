@@ -1,0 +1,941 @@
+ITEMS
+=====
+
+For "kit" in server.json, the rule mp_loot_items and the chat order /item <number> <how many>.
+
+    1  Canned Beans
+    2  Canned Tuna
+    3  Tactical Bacon
+    4  Rice
+    5  Tomato
+    6  Apple
+    7  Banana
+    8  Pipsi
+    9  Spite
+   10  Kvas
+   11  5.56x45 Ammo
+   12  .45 ACP Ammo
+   13  7.62x54R Ammo
+   14  7.62x39 Ammo
+   15  5.45x39 Ammo
+   16  .357 M Ammo
+   17  12 Cal Ammo
+   18  Bandage
+   19  IV Blood Bag
+   20  Flare
+   21  F1 Grenade
+   22  9V Battery
+   23  Campfire Kit
+   24  Matches
+   25  Whiskey
+   26  Rags
+   27  Cranberries
+   28  IV Saline Bag
+   29  Vitamins
+   30  Nota-Cola
+   31  Zucchini
+   32  Bell Pepper
+   33  Orange
+   34  Heatpack
+   35  Sewing Kit
+   36  Gun Cleaning Kit
+   37  Ashwood Stick
+   38  Wooden Sticks
+   39  Duct Tape
+   40  Burlap Sack
+   41  Rope
+   42  Hunting Knife
+   43  Army Knife
+   44  Butcher Knife
+   45  Morphine
+   46  Tetracycline
+   47  Tomato Seeds Pack
+   48  Bell Pepper Seeds Pack
+   49  Newspapers
+   50  Woodpiles
+   51  Crafted Arrow
+   52  Composite Arrow
+   53  Gasoline Can
+   54  Water Bottle
+   55  Canteen
+   56  Landmine
+   57  Bear Trap
+   58  .22 LR Ammo
+   59  Car Tool Kit
+   60  Raw Meat
+   61  Roasted Meat
+   62  Nuka-Cola
+   63  Energy Drink
+   64  Equivalent Exchange
+   65  Item Carryover
+   66  Build Mode
+   67  Experience Shop
+   68  Zucchini Seeds Pack
+   69  9x19 P Ammo
+   70  Barbed Wire
+   71  Raw Rabbit
+   72  Roasted Rabbit
+   73  Cloudberries
+   74  Bilberries
+   75  Radio
+   76  RDS
+   77  PU Scope
+   78  PSO-1 Scope
+   79  ACOG Scope
+   80  5.45 Suppressor
+   81  5.56 Suppressor
+   82  Hacksaw
+   83  Bandolier
+   84  4-dial Codelock
+   85  MRE
+   86  Spinning Fishing Rod
+   87  Simple Fishing Rod
+   88  Protective Case
+   89  Magpul
+   90  Choke
+   91  Herring
+   92  Salmon
+   93  Ruffe
+   94  Perch
+   95  Small Grilled Fillet
+   96  Large Grilled Fillet
+   97  Psilocybin🍄
+   98  Long Range Scope
+   99  Claymore
+  100  9x18 M Ammo
+  101  9x39 Ammo
+  102  Molotov Cocktail
+  103  Flare Gun
+  104  50 BMG Ammo Can
+  105  40mm Grenade Shot
+  106  VOG-25 Grenade Shot
+  107  M203 Grenade Launcher
+  108  GP-25 Grenade Launcher
+  109  IV Kit
+  110  Whetstone
+  111  AK Grip
+  112  Rail Grip
+  113  Map Notes
+  114  Elderberries
+  115  Binoculars
+  116  Scout Handbook
+  117  Canvas
+  118  Adhesive Plaster
+  119  M18 Smoke Grenade
+  120  Soviet Cigarettes
+  121  Beer
+  122  Epoxy Glue
+  123  Fertilizer
+  124  Laser Sight
+  125  Lighter
+  126  Keycard
+  127  Makeshift Suppressor
+  128  AN/PVS-4 Scope
+  129  1PN51 Scope
+  130  C-MAG 5.56 Drum
+  131  7.62x39 Drum Mag
+  132  Frying Pan
+  133  Gas Mask
+  134  Balaclava
+  135  GP-5 Gas Mask
+  136  Clown Mask
+  137  Combat Gloves
+  138  .308 Win Ammo
+  139  Sneakers
+  140  Woodland Boots
+  141  Assault Boots
+  142  Rifle Sling
+  143  Charcoal Tablets
+  144  Blowtorch
+  145  Ghillie Suit
+  146  Underbarrel Flashlight
+  147  Laser AK Grip
+  148  Laser Rail Grip
+  149  7.62 Suppressor
+  150  Digital Codelock
+  151  FNX 45
+  152  Colt 1911
+  153  Magnum Revolver
+  154  IZh-43
+  155  Remington 870
+  156  Mosin-Nagant
+  157  SKS
+  158  M4A1
+  159  AKM
+  160  AK-74
+  161  AKs-74u
+  162  L85A2
+  163  Improvised Bow
+  164  Hunting Crossbow
+  165  Amphibia S
+  166  Ruger 10/22 Sporter
+  167  M92 Repeater
+  168  SVD Dragunov
+  169  MP5K
+  170  Glock 17
+  171  Sawn-Off IZh-43
+  172  Mosin Obrez
+  173  UMP-45
+  174  RPK
+  175  FN-FAL
+  176  Engraved Colt
+  177  AUG A1
+  178  Saiga-12K
+  179  MAC-10
+  180  Mare's Leg
+  181  PM
+  182  PB
+  183  PP-19 Bizon
+  184  OTs-14 Groza
+  185  VSS Vintorez
+  186  SV-98
+  187  Madsen
+  188  AN-94
+  189  Desert Eagle
+  190  Silenced Remington
+  191  Colt M16A2
+  192  KRISS Vector
+  193  M4A1
+  194  AKM
+  195  M70 Tundra
+  196  Saiga-12K
+  197  RPK
+  198  M16A2
+  199  AUG A1
+  200  Pipe Wrench
+  201  Shovel
+  202  Hatchet
+  203  Baseball Bat
+  204  Fire Axe
+  205  Crowbar
+  206  Pickaxe
+  207  Pitchfork
+  208  Sledgehammer
+  209  Crusader Sword
+  210  Pan
+  211  Katana
+  212  Barbed Bat
+  213  Chainsaw
+  214  Generator
+  215  Metal Sheet
+  216  Torch
+  217  Green Barrel
+  218  Blue Barrel
+  219  Yamato Katana
+  230  Milkor MGL
+  231  Blaze
+  232  FAMAS F1
+  233  Mini-14
+  234  M79
+  235  Obrez Blaze
+  236  Longhorn
+  237  AK-74
+  238  AKs-74u
+  239  Mini-UZI
+  240  AS-VAL
+  241  M249 SAW
+  242  OSV-96
+  243  M-40 Flamethrower
+  244  Romero 77 Hatchet
+  245  M134 Minigun
+  246  PKM
+  247  SCAR-17
+  248  SIG MCX Spear
+  249  KAC SR-25
+  250  Gas Mask
+  251  Army Helmet
+  252  Moto Helmet
+  253  Moto Helmet
+  254  Warm Hat
+  255  Beret
+  256  Cap
+  257  Balaclava
+  258  Ushanka
+  259  Hard Hat
+  260  Headlamp
+  261  Cowboy Hat
+  262  Welding Mask
+  263  Gorka Helmet
+  264  Police Hat
+  265  NVG
+  266  Bandana
+  267  Crusader Helm
+  268  Pilot Helmet
+  269  Altyn Helmet
+  270  Rys-T Helmet
+  271  GP-5 Gas Mask
+  272  Clown Mask
+  273  Assault Helmet
+  274  Assault Helmet
+  275  Assault Helmet
+  276  Assault Helmet
+  277  NV Altyn Helmet
+  278  T65 Helmet
+  279  GPNVG-18
+  280  Assault Helmet GPNVG-18
+  281  Assault Helmet GPNVG-18
+  282  Ops-Core FAST MT
+  283  Ops-Core FAST MT
+  284  Ops-Core FAST MT
+  285  Ops-Core FAST MT
+  286  Ops-Core FAST MT P45
+  287  Ops-Core FAST MT P45
+  288  Ops-Core FAST MT GPNVG-18
+  289  Ops-Core FAST MT GPNVG-18
+  290  Maska-1SCh Killa
+  291  LShZ-2DTM Vulkan
+  292  LShZ-2DTM Vulkan
+  293  LShZ-2DTM Vulkan (Face Shield)
+  294  LShZ-2DTM Vulkan (Face Shield)
+  295  LShZ-2DTM Vulkan (Armored Face Shield)
+  296  LShZ-2DTM Vulkan (Armored Face Shield)
+  297  LShZ-2DTM Vulkan
+  298  LShZ-2DTM Vulkan
+  299  UN Army Helmet
+  300  Jeans
+  301  Worker Pants
+  302  Tracksuit Pants
+  303  Gorka Pants
+  304  Orel Pants
+  305  Paramedic Pants
+  306  Hunter Pants
+  307  Firefighter Pants
+  350  T-shirt
+  351  Shirt
+  352  Shirt
+  353  Raincoat
+  354  Jacket
+  355  Gorka Jacket
+  356  Hoodie
+  357  Hoodie
+  358  Trench Coat
+  359  Paramedic Jacket
+  360  Orel Jacket
+  361  Tracksuit Jacket
+  362  Dress
+  363  Down Jacket
+  364  Hunter Jacket
+  365  Sweater
+  366  Awesome Hoodie
+  367  Firefighter Jacket
+  368  Crusader Armor
+  400  Ballistic Vest
+  401  Press Vest
+  402  Assault Vest
+  403  High Capacity Vest
+  404  Kevlar Vest
+  405  Soviet Vest
+  406  Apron
+  407  Ghillie Suit
+  408  M Heavy Armor Vest
+  409  Chem Suit
+  410  M Kevlar CBRN Suit
+  411  M Heavy CBRN Suit
+  412  M Ghillie CBRN Suit
+  413  Hazmat Suit
+  414  NBC Suit
+  415  CBRN Suit
+  416  Stab Vest
+  450  Taloon Backpack
+  451  Hunting Backpack
+  452  Mountain Backpack
+  453  School Backpack
+  454  Improvised Sling Bag
+  455  Improvised Backpack
+  456  Civilian Tent
+  457  Tortilla Backpack
+  458  Satchel
+  459  Army Satchel
+  460  Medical Satchel
+  461  Supplies Stash
+  462  Fuel Pack
+  463  ALICE Backpack
+  700  NBC Boots
+  701  NBC Gloves
+  702  Chem Suit
+  703  Hazmat Suit
+  704  12 Cal Drum Mag
+  705  Dye Bucket🎨
+  706  Headlamp
+  707  NVG
+  708  AI-2 Medkit
+  709  Dog Kennel
+  710  Adrenaline
+  711  CBRN Suit
+  712  Advanced Map
+  713  NBC Suit
+  714  Deerskin
+  715  C-MAG 5.45 Drum
+  716  Spiked Collar
+  717  Saddlebag
+  718  Egg
+  719  Raw Chicken
+  720  Cooked Chicken
+  721  Mini Sights
+  722  Pistol Suppressor
+  723  Pistol Flashlight
+  724  Fried Eggs
+  725  Pepper Steak
+  726  Shakshuka
+  727  Searchlight
+  728  Earthworm
+  729  VOG-25 Khatabka
+  730  FNX 45
+  731  Colt 1911
+  732  Magnum Revolver
+  733  Amphibia S
+  734  Glock 17
+  735  Sawn-Off IZh-43
+  736  Mosin Obrez
+  737  Engraved Colt
+  738  Mare's Leg
+  739  PM
+  740  PB
+  741  Desert Eagle
+  742  M79
+  743  Obrez Blaze
+  744  Longhorn
+  745  MAC-10
+  746  Mini-UZI
+  747  C-4
+  748  Santa Hat
+  749  Christmas Presents
+  750  Human Meat
+  751  Cooked Human Meat
+  752  Satchel
+  753  Army Satchel
+  754  Medical Satchel
+  755  Weapon Case
+  756  Pistol Holster
+  757  Work Gloves
+  758  12.7x108 Ammo
+  759  Water Filter (Good)
+  760  Water Filter (empty)
+  761  Ammo Box
+  762  Ammo Box
+  763  Ammo Box
+  764  Ammo Box
+  765  Ammo Box
+  766  Ammo Box
+  767  Ammo Box
+  768  Ammo Box
+  769  Ammo Box
+  770  Ammo Box
+  771  Ammo Box
+  772  Ammo Box
+  773  Ammo Box
+  774  Ammo Box
+  775  Ammo Box
+  776  Ammo Box
+  777  Pear
+  778  Burlap Sack (Chicken)
+  779  Burlap Sack (Pig)
+  780  Raw Wolf Meat
+  781  Roasted Wolf Meat
+  782  Raw Bear Meat
+  783  Roasted Bear Meat
+  784  Bear Hide
+  785  Romero 77 Hatchet
+  786  Jack o' Lantern
+  787  Witch Hat
+  788  Christmas Lights
+  789  NVG P45
+  790  NVG P45
+  791  Assault Helmet P45
+  792  Assault Helmet P45
+  793  Pox Vial
+  794  40mm Pox Grenade
+  795  Lockpick
+  796  Flag Pole Kit
+  797  Zenit RK-1 Tactical AK Laser Grip
+  798  Zenit RK-1 Tactical Laser Grip
+  799  AFG-2 Angled AK Laser Grip
+  800  AFG-2 Angled Laser Grip
+  801  Hera Arms CQR Gen 1.0 Front AK Laser Grip
+  802  Hera Arms CQR Gen 1.0 Front Laser Grip
+  803  Fortis Shift AK Laser Grip
+  804  Fortis Shift Laser Grip
+  805  Zenit RK-1 Tactical Grip
+  806  AFG-2 Angled Grip
+  807  Hera Arms CQR Gen 1.0 Front Grip
+  808  Fortis Shift Grip
+  809  Holographic Sight
+  810  Trijicon MRO 1x25 RDS 3x Magnifier Sight
+  811  HoloSun AEM Holosight
+  812  Fortis Shift AK Grip
+  813  AFG-2 Angled AK Grip
+  814  Zenit RK-1 Tactical AK Grip
+  815  Hera Arms CQR Gen 1.0 Front AK Grip
+  816  Sig Sauer Spear QD Suppressor
+  817  PMAG D-50
+  818  Leupold Mark 5HD Scope (Black)
+  819  Leupold Mark 5HD Scope (Tan)
+  820  Harris Bipod
+  821  Zagorky Peanuts
+  822  Pájka
+  823  GPNVG-18
+  850  M14
+  851  AA-12
+  852  QBZ-95
+  853  QBZ-191
+  854  5.8x42 Ammo
+  855  .338 Ammo
+  856  Barrett M82
+  857  AX-50
+  858  AWM L114A1
+  859  R700
+  860  C14 Timberwolf
+  861  SPAZ-12
+  862  MK18
+  863  MK47
+  864  SA58 Para
+  865  MK47 w/Drum
+  866  PSB-1 Suppressor
+  867  AI .338 LM Suppressor
+  868  Black Oil Rig Key
+  869  Orange Oil Rig Key
+  870  Red Oil Rig Key
+  871  Blue Cargo Ship Key
+  872  Red Oil Rig Access Card
+  873  Blue Cargo Ship Keycard
+  874  Green Access Keycard
+  875  QGF-03 UN Helmet
+  876  Yellow King Helmet
+  877  MK18 w/Drum
+  878  AK-101
+  879  AK-101 w/Drum
+  880  Potato
+  881  Carrot
+ 1001  Rusty Bolts
+ 1002  Hex Nuts
+ 1003  Metal Washers
+ 1004  Nails
+ 1005  Screws
+ 1006  Ball Bearing
+ 1007  Steel Spring
+ 1008  Scrap Metal
+ 1009  Copper Wire
+ 1010  Insulated Wires
+ 1011  Electrical Tape
+ 1012  Duct Tape
+ 1013  Cable Ties
+ 1014  Electrical Fuse
+ 1015  Light Bulb
+ 1016  Spark Plug
+ 1017  AA Battery
+ 1018  D Battery
+ 1019  Ceramic Insulator
+ 1020  Battery Pack
+ 1021  Circuit Board
+ 1022  RAM Module
+ 1023  Processor
+ 1024  Broken Smartphone
+ 1025  Cracked LCD Panel
+ 1026  Computer Fan
+ 1027  Hard Drive
+ 1028  Power Supply Unit
+ 1029  Electric Motor
+ 1030  Electrical Relay
+ 1031  Capacitors
+ 1032  Transformer
+ 1033  Wrench
+ 1034  Pliers
+ 1035  Screwdriver
+ 1036  Hammer
+ 1037  Hacksaw
+ 1038  Measuring Tape
+ 1039  Metal File
+ 1040  Hand Drill
+ 1041  Empty Tin Can
+ 1042  Crushed Aluminium Can
+ 1043  Empty Glass Bottle
+ 1044  Broken Glass
+ 1045  Silica Gel Packet
+ 1046  Rubber Hose
+ 1047  Rubber Scraps
+ 1048  Worn Tyre Chunk
+ 1049  Pressure Gauge
+ 1050  Valve Wheel
+ 1051  Pipe Elbow
+ 1052  Rusty Pipe
+ 1053  Bicycle Chain
+ 1054  Gear Cog
+ 1055  Padlock
+ 1056  Key Ring
+ 1057  Sewing Thread
+ 1058  Fabric Scraps
+ 1059  Leather Scraps
+ 1060  Rope
+ 1061  Soap
+ 1062  Toothpaste
+ 1063  Empty Oil Tin
+ 1064  Air Filter
+ 1065  Gold Wristwatch
+ 1066  Silver Pocket Watch
+ 1067  Gold Chain
+ 1068  Ruby Ring
+ 1069  Pearl Necklace
+ 1070  Golden Brooch
+ 1071  Silver Bracelet
+ 1072  Gold Ingot
+ 1073  Silver Ingot
+ 1074  Old Coins
+ 1075  Banknote Roll
+ 1076  Leather Wallet
+ 1077  Passport
+ 1078  Classified Documents
+ 1079  Red Access Keycard
+ 1080  Blue Access Keycard
+ 1081  USB Flash Drive
+ 1082  SD Memory Card
+ 1083  Solid-State Drive
+ 1084  Graphics Card
+ 1085  Handheld Radio
+ 1086  Digital Camera
+ 1087  Camera Lens
+ 1088  Handheld Game Console
+ 1089  Radiation Dosimeter
+ 1090  Digital Multimeter
+ 1091  Compass
+ 1092  Binoculars (broken)
+ 1093  Brass Telescope
+ 1094  Stopwatch
+ 1095  Security Key Fob
+ 1096  GPS Receiver
+ 1097  Golden Cat Figurine
+ 1098  Bronze Horse Figurine
+ 1099  Wooden Bear Figurine
+ 1100  Porcelain Teacup
+ 1101  Silver Spoon
+ 1102  Brass Candlestick
+ 1103  Jade Pendant
+ 1104  Purple Gemstone
+ 1105  Coffee Bag
+ 1106  Tea Box
+ 1107  Chocolate Bar
+ 1108  Sugar Packet
+ 1109  Chewing Gum
+ 1110  Cigarette Carton
+ 1111  Cigar Case
+ 1112  Matchbox
+ 1113  Fuel Conditioner
+ 1114  Gun Oil
+ 1115  Sewing Kit
+ 1116  Copper Foil
+ 1117  Silicone Sealant
+ 1118  Instant Glue
+ 1119  Polishing Paste
+ 1120  Metal Rivets
+ 1121  Document Pouch
+ 1122  Technical Blueprint
+ 1123  Microfilm Reel
+ 1124  Cassette Tape
+ 1125  VHS Tape
+ 1126  Floppy Disk
+ 1127  Military Dog Tags
+ 1128  Stamp Album
+ 1129  Sterile Swab Tube
+ 1130  Specimen Jar
+ 1131  Petri Dish
+ 1132  Test Tube Rack
+ 1133  Microscope Slide Box
+ 1134  Glass Pipette
+ 1135  Graduated Cylinder
+ 1136  Conical Flask
+ 1137  Amber Reagent Vial
+ 1138  Litmus Paper Booklet
+ 1139  Chromatography Strip Tin
+ 1140  Glass Stirring Rod
+ 1141  Porcelain Crucible
+ 1142  Mortar and Pestle
+ 1143  Glass Funnel
+ 1144  Laboratory Powder Scoop
+ 1145  Surgical Scissors
+ 1146  Hemostat Forceps
+ 1147  Precision Tweezers
+ 1148  Scalpel
+ 1149  Dental Mirror
+ 1150  Dental Probe
+ 1151  Stethoscope
+ 1152  Otoscope
+ 1153  Pulse Oximeter
+ 1154  Digital Thermometer
+ 1155  Blood Pressure Cuff
+ 1156  Ophthalmoscope
+ 1157  Reflex Hammer
+ 1158  Tongue Depressor Pack
+ 1159  Dental Crown
+ 1160  Denture Case
+ 1161  Saline IV Bag
+ 1162  Blood Bag
+ 1163  IV Drip Tubing
+ 1164  Sterile Syringe
+ 1165  Sterile Needle Packet
+ 1166  Suture Kit
+ 1167  Tourniquet
+ 1168  Medical Splint
+ 1169  Instant Cold Pack
+ 1170  Heat Patch
+ 1171  Burn Gel Sachet
+ 1172  Alcohol Wipe Sachet
+ 1173  Inhaler
+ 1174  Nasal Spray
+ 1175  Eye Drops
+ 1176  Dental Cement Pot
+ 1177  Protective Goggles
+ 1178  Surgical Glove Pack
+ 1179  Bouffant Cap
+ 1180  Shoe Cover Pack
+ 1181  Folded Sterile Drape
+ 1182  Folded Laboratory Apron
+ 1183  Biohazard Sample Case
+ 1184  Film Radiation Badge
+ 1185  Microscope Objective
+ 1186  Centrifuge Rotor
+ 1187  Microscope Eyepiece
+ 1188  Vacuum Flask Stopper
+ 1189  Rubber Lab Stopper
+ 1190  Test Tube Brush
+ 1191  Reagent Bottle Caps
+ 1192  Specimen Envelope
+ 1193  Ratchet Driver
+ 1194  Socket Set Case
+ 1195  Hex Key Set
+ 1196  Bolt Cutters
+ 1197  Crowbar
+ 1198  Pipe Wrench
+ 1199  Wire Strippers
+ 1200  Tin Snips
+ 1201  Chisel
+ 1202  Centre Punch
+ 1203  Bench Vise
+ 1204  G Clamp
+ 1205  Spirit Level
+ 1206  Vernier Calipers
+ 1207  Soldering Iron
+ 1208  Solder Spool
+ 1209  Drill Bit Set
+ 1210  Grinding Disc
+ 1211  Cutting Disc
+ 1212  Sandpaper Sheets
+ 1213  Wire Brush
+ 1214  Welding Electrode Bundle
+ 1215  Propane Cylinder
+ 1216  Blowtorch Head
+ 1217  Hydraulic Jack
+ 1218  Pulley Block
+ 1219  Turnbuckle
+ 1220  Carabiner
+ 1221  Steel Cable Reel
+ 1222  Chain Hook
+ 1223  Lifting Shackle
+ 1224  Lifting Strap
+ 1225  Plumbing Tee
+ 1226  Pipe Flange
+ 1227  Water Tap
+ 1228  Brass Coupler
+ 1229  Radiator Cap
+ 1230  Thermostat Housing
+ 1231  Engine Piston
+ 1232  Connecting Rod
+ 1233  Camshaft
+ 1234  Crankshaft
+ 1235  Alternator
+ 1236  Starter Motor
+ 1237  Clutch Plate
+ 1238  Brake Pads
+ 1239  Brake Disc
+ 1240  Fuel Filter
+ 1241  Ceramic Tile
+ 1242  Clay Brick
+ 1243  Cement Bag
+ 1244  Plaster Bag
+ 1245  Roofing Shingles
+ 1246  Insulation Foam
+ 1247  Plywood Boards
+ 1248  Fibreglass Roll
+ 1249  Gunpowder Jar
+ 1250  Sulphur Bag
+ 1251  Coal Lump
+ 1252  Charcoal Lump
+ 1253  Lead Scrap
+ 1254  Zinc Scrap
+ 1255  Steel Rebar Bundle
+ 1256  Aluminium Extrusion
+ 1257  Wedding Photograph
+ 1258  Portrait Frame
+ 1259  Military Medal
+ 1260  Award Ribbon
+ 1261  Enamel Pin
+ 1262  Sheriff Badge
+ 1263  Hockey Mask
+ 1264  Ceramic Vase
+ 1265  Harmonica
+ 1266  Music Box
+ 1267  Chess Knight
+ 1268  Domino Tiles
+ 1269  Playing Cards
+ 1270  Dice Pair
+ 1271  Puzzle Cube
+ 1272  Yo-Yo
+ 1273  Toothbrush
+ 1274  Comb
+ 1275  Folding Razor
+ 1276  Shaving Brush
+ 1277  Razor Blade Pack
+ 1278  Nail Clippers
+ 1279  Hand Mirror
+ 1280  Hair Clip
+ 1281  Dishcloth
+ 1282  Cleaning Sponge
+ 1283  Steel Wool
+ 1284  Scouring Powder Tin
+ 1285  Detergent Packet
+ 1286  Laundry Powder Box
+ 1287  Beeswax Block
+ 1288  Shoe Polish Tin
+ 1289  Empty Food Jar
+ 1290  Can Opener
+ 1291  Corkscrew
+ 1292  Tea Strainer
+ 1293  Fork
+ 1294  Ladle
+ 1295  Saucepan
+ 1296  Mess Tin
+ 1297  Fishing Line Spool
+ 1298  Fish Hook Packet
+ 1299  Fishing Sinkers
+ 1300  Fishing Bobber
+ 1301  Metal Fishing Lure
+ 1302  Foam Fishing Float
+ 1303  Folded Gill Net
+ 1304  Folded Crab Trap
+ 1305  Tent Peg Bundle
+ 1306  Folded Tarpaulin
+ 1307  Rolled Sleeping Mat
+ 1308  Emergency Foil Blanket
+ 1309  Mosquito Net
+ 1310  Survival Whistle
+ 1311  Signal Mirror
+ 1312  Hand Warmer Packet
+ 1313  Empty Map Case
+ 1314  Waterproof Notebook
+ 1315  Pencil Bundle
+ 1316  Fountain Pen
+ 1317  Ink Bottle
+ 1318  Magnifying Glass
+ 1319  Old Hardcover Book
+ 1320  Binocular Case
+ 1321  Rigid Solar Panel
+ 1322  Folding Solar Panel
+ 1323  Cracked Solar Panel
+ 1324  Loose Photovoltaic Cell
+ 1325  Solar Mounting Rail
+ 1326  Panel Tilt Bracket
+ 1327  Solar Junction Box
+ 1328  MC4 Connector Pair
+ 1329  PWM Charge Controller
+ 1330  MPPT Charge Controller
+ 1331  Power Inverter
+ 1332  DC-DC Converter
+ 1333  DC Circuit Breaker
+ 1334  Inline Fuse Holder
+ 1335  Busbar Block
+ 1336  Grounding Rod
+ 1337  Deep-Cycle Battery
+ 1338  Lithium Storage Battery
+ 1339  Battery Isolator Switch
+ 1340  Battery Terminal Clamps
+ 1341  Heavy Battery Leads
+ 1342  Battery Balancer Board
+ 1343  Panel-Mount Voltmeter
+ 1344  Battery Hydrometer
+ 1345  Compact Wind Turbine
+ 1346  Micro Water Turbine
+ 1347  Hand-Crank Dynamo
+ 1348  Thermoelectric Module
+ 1349  Pedal Generator
+ 1350  Generator Pull Starter
+ 1351  Generator Regulator
+ 1352  Carbon Brushes
+ 1353  Extension Cord Reel
+ 1354  Outdoor Power Strip
+ 1355  Weatherproof Socket
+ 1356  Terminal Strip
+ 1357  Crimp Terminal Box
+ 1358  Cable Gland Set
+ 1359  Heat-Shrink Tubing
+ 1360  Electrical Conduit Bend
+ 1361  LED Work Light
+ 1362  Solar Lantern
+ 1363  Motion Detector
+ 1364  Photocell Sensor
+ 1365  Timer Switch
+ 1366  Float Switch
+ 1367  Thermostat Switch
+ 1368  Electrical Enclosure
+ 1369  Submersible Water Pump
+ 1370  Diaphragm Water Pump
+ 1371  Inline Water Strainer
+ 1372  Sediment Filter Cartridge
+ 1373  Ceramic Water Filter
+ 1374  Rainwater Diverter
+ 1375  Drip Irrigation Nozzle
+ 1376  Hose Quick Connector
+ 1377  Foldable Antenna
+ 1378  Coaxial Cable
+ 1379  PoE Injector
+ 1380  Ethernet Switch
+ 1381  Wireless Access Point
+ 1382  Ceramic Heating Element
+ 1383  Power Resistor
+ 1384  Copper Heat Sink
+ 1385  Red Key
+ 1386  Blue Key
+ 1387  Green Key
+ 1388  Yellow Key
+ 1389  Orange Key
+ 1390  White Key
+ 1391  Purple Key
+ 1392  Black Key
+ 1393  Rusty Key
+ 1394  Skorpion vz. 61
+ 1395  1P21 Scope
+ 1397  .308 Suppressor
+ 1398  Wool Gloves
+ 1399  Combat Gloves
+ 1400  Combat Boots
+ 1401  Rain Boots
+ 1402  Canned Yellow Peaches
+ 1403  Canned Spaghetti
+ 1404  Unknown Can
+ 1405  Canned Crab Meat
+ 1406  6x4 Bayonet
+ 1407  M9 Bayonet
+ 1408  Captain's Cabin Key
+ 1409  Advanced Access Card
+ 1410  Skorpion vz. 61
+ 1411  Surgical Gloves
+ 1412  Hiking Boots
+ 1413  Work Boots
+ 1414  Winter Boots
+ 1415  Service Gloves
+ 1416  Padded Gloves
+ 1417  DryBag Backpack (Yellow)
+ 1418  DryBag Backpack (Orange)
+ 1419  DryBag Backpack (Green)
+ 1420  DryBag Backpack (Blue)
+ 1421  DryBag Backpack (Black)
+ 1422  LShZ-2DTM Vulkan P45
+ 1423  LShZ-2DTM Vulkan P45
+ 1424  LShZ-2DTM Vulkan GPNVG-18
+ 1425  LShZ-2DTM Vulkan GPNVG-18
+ 1426  Vulkan Face Shield
+ 1427  Vulkan Armored Face Shield
+ 1428  AN/PEQ-15
+ 1429  Steiner DBAL-A2
+ 1430  B.E. Meyers MAWL-C1+
+ 1431  Zenitco Perst-4
+ 1432  NcSTAR Tactical Blue Laser
+ 1433  Ammo Box
+ 1434  Ammo Box

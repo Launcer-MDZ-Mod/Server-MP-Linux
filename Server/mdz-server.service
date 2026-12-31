@@ -1,0 +1,19 @@
+# Starts the server together with the computer (systemd). Change the two paths and the user, then:
+#   sudo cp mdz-server.service /etc/systemd/system/ && sudo systemctl daemon-reload && sudo systemctl enable --now mdz-server
+#   sudo systemctl stop mdz-server      saves the world and ends the server
+[Unit]
+Description=MDZ+ server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=mdz
+WorkingDirectory=/home/mdz/mdz-server/Server
+ExecStart=/home/mdz/mdz-server/Server/start-server.sh
+KillMode=mixed
+TimeoutStopSec=60
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

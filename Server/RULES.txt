@@ -1,0 +1,118 @@
+WORLD RULES
+===========
+
+Change them in the game (chat: /admin, page "World rules") or write them into server.json, for example
+
+  "rules": { "mp_loot_pct": 150, "perk_keepinv": 1, "mp_no_raid": 1, "mp_npc_off": "tank,witch", "mp_loot_items": "2:0,43:200" }
+
+Rules in server.json are read again when you save the file; no restart is needed. A rule that is not there has its normal value.
+
+mp_team_ff               Team friendly fire
+                         0 = no, 1 = yes, normal: 0
+mp_los_required          Require line of sight
+                         0 = no, 1 = yes, normal: 1
+mp_los_darkness          LOS darkness
+                         0.05 to 1, normal: 0.5
+mp_los_range             LOS view range
+                         0.3 to 3, normal: 1.5
+mp_map_all               Everyone sees players on the map
+                         0 = no, 1 = yes, normal: 0
+mp_map_vehicles          Vehicles shown on the map
+                         0 = no, 1 = yes
+mp_far_view              Distant horizon: the farthest zoom allowed (0 = off, 1 = near, 2 = far, 3 = very far)
+                         0 to 3, normal: 1
+mp_no_bunker             Bunkers closed
+                         0 = no, 1 = yes, normal: 0
+mp_bk_every              Bunker: minutes between openings
+                         5 to 600
+mp_bk_open               Bunker: minutes open
+                         1 to 60
+mp_bk_gas                Bunker: minutes of gas at closing
+                         0 to 10
+mp_no_travel             Island travel closed
+                         0 = no, 1 = yes, normal: 0
+mp_ferry_wait            Island travel: minutes before the boat leaves
+                         0 to 30
+mp_evac_travel           Bunker evac elevator: vote to travel to the next island (also past island 6)
+                         0 = no, 1 = yes, normal: 0
+mp_no_return_boat        Radiation island: no return boat
+                         0 = no, 1 = yes
+perk_keepinv             Keep inventory
+                         0 = no, 1 = yes
+mp_bring_own             Newcomers bring their single-player survivor
+                         0 = no, 1 = yes
+mp_rejoin_wait           Seconds a player who left must wait before joining again (0 = none)
+                         0 to 600
+mp_team_style_admin      Only admins change team colours and clan tags
+                         0 = no, 1 = yes
+mp_npc_budget            NPC budget per area
+                         10 to 1000, normal: 30
+mp_vehicle_budget        Vehicle limit (0 = none)
+                         0 to 200
+mp_npc_off               NPC types that never spawn
+                         names with commas between them, see below
+mp_tg_bandits            Training grounds (location 39): bandits instead of infected
+                         0 = no, 1 = yes, normal: 0
+mp_loot_pct              World loot amount (% of normal)
+                         0 to 300, normal: 100
+mp_loot_items            Loot control per item
+                         item:percent with commas between them, up to 300 items. 0 = never, 100 = normal, 300 = three times as often. Item numbers: ITEMS.txt
+mp_item_life             Items on the ground: minutes before they disappear (0 = never)
+                         0 to 1440
+mp_crate_respawn         Crates: minutes the area must be empty before they refill (0 = never)
+                         0 to 1440
+mp_no_raid               Raiding off (C-4, molotov, flag pole takeover)
+                         0 = no, 1 = yes
+mp_raid_walls            Raiding: C-4 and molotovs also break walls, tents and other structures (off = only gates and doors)
+                         0 = no, 1 = yes
+mp_raid_c4_only          Raiding: only C-4 damages structures (molotov fire does not)
+                         0 = no, 1 = yes
+mp_raid_level            Raid difficulty: C-4 to break a wooden / metal gate
+                         0 to 3
+mp_flag_claim_s          Flag pole takeover: seconds the raider must stay at the pole
+                         10 to 3600
+mp_lock_battery_days     Digital Codelock battery: in-game days it lasts (0 = never runs down)
+                         0 to 60
+perk_wxnj                No weapon / item wear
+                         0 = no, 1 = yes
+perk_cybb                Unlimited items
+                         0 = no, 1 = yes
+perk_pz                  Double life limit
+                         0 = no, 1 = yes
+perk_byt                 Stronger zombies
+                         0 = no, 1 = yes
+perk_xgzz                Blood Moon
+                         0 = no, 1 = yes
+perk_qldy                NPCs fire automatic weapons
+                         0 = no, 1 = yes
+perk_bleed               Deep wounds (bleeding in three stages)
+                         0 = no, 1 = yes
+perk_djjh                Equivalent exchange
+                         0 = no, 1 = yes
+perk_jtcl                Extra inventory slots
+                         0 = no, 1 = yes
+perk_jzs                 Build mode
+                         0 = no, 1 = yes
+perk_exp                 XP item shop
+                         0 = no, 1 = yes
+
+Names for mp_npc_off (they never spawn):
+
+  common       Common infected
+  riot         Riot infected
+  fast         Fast infected
+  hazmat       Hazmat infected
+  army         Army infected
+  altyn        Altyn (army boss)
+  shooter      Gunners and riflemen
+  spitter      Spitters
+  screamer     Screamers
+  tank         The Tank
+  jumper       Jumpers
+  fastboss     Fast boss
+  witch        Witches
+  fanger       Blood Fanger
+  bandit       Bandits
+  wildlife     Wildlife
+  ravager      Ravager
+  grenadier    Infected Grenadier
