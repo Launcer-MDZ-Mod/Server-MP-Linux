@@ -87,6 +87,16 @@ bash codespace/start.sh
 cd /workspaces/Server-MP-Linux
 grep adminPassword mdz-server/Server/server.json
 python3 codespace/panel.py
+cd /workspaces/Server-MP-Linux
+B=cadangan-303-$(date +%H%M) && mkdir -p $B &&
+cp -r mdz-server/MDZ+Server_Data mdz-server/UnityPlayer.so $B/ &&
+for f in Managed/MDZ.Runtime.dll boot.config data.unity3d resources.resource; do
+  git show HEAD:mdz-server/$f > "mdz-server/MDZ+Server_Data/$f"
+done &&
+git show HEAD:UnityPlayer.zip > /tmp/up.zip &&
+unzip -p /tmp/up.zip '*UnityPlayer.so' > /tmp/UnityPlayer.so &&
+mv /tmp/UnityPlayer.so mdz-server/UnityPlayer.so &&
+echo SELESAI
 git pull
 ```
 lalu jalankan lagi. Untuk dunia baru: `rm -rf .data/profile` sebelum menjalankan.
