@@ -76,8 +76,17 @@ Kalau folder `game/` tidak ada, host memuat `GAME_URL` (bawaan: situs Pages). Ce
 
 ## Memperbarui
 ```bash
-pkill -f "node start.js"
-pkill -f chrome
+cd /workspaces/Server-MP-Linux
+bash codespace/stop.sh
+cd mdz-server/Server
+[ -d world ] && mv world world-lama-$(date +%F-%H%M)
+sed -i 's/"island": *[0-9]*/"island": 5/; s/"locations": *[0-9]*/"locations": 4/; s/"lan": *false/"lan": true/' server.json
+grep -E '"(island|locations|lan|adminPassword)"' server.json
+cd /workspaces/Server-MP-Linux
+bash codespace/start.sh
+cd /workspaces/Server-MP-Linux
+grep adminPassword mdz-server/Server/server.json
+python3 codespace/panel.py
 git pull
 ```
 lalu jalankan lagi. Untuk dunia baru: `rm -rf .data/profile` sebelum menjalankan.
