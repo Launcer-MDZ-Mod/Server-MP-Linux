@@ -1,10 +1,10 @@
-MDZ+ Unity 3.0.3 - server for Linux (64-bit x86, no screen needed)
+MDZ+ Unity 3.0.3.1 - server for Linux (64-bit x86, no screen needed)
 
-1. unzip "MDZ+ Unity 3.0.3 Linux SERVER.zip"
+1. unzip "MDZ+ Unity 3.0.3.1 Linux SERVER.zip"
 2. cd mdz-server/Server
 3. ./start-server.sh        the first start writes server.json
 4. ./stop-server.sh, change server.json (name, passwords), ./start-server.sh
 5. open the port for the players:  sudo ufw allow 47777/udp   (and as UDP in the firewall of your provider)
 
 Everything else (all settings, admin commands, start with the computer, updates) is in Server/README.txt, all world rules in RULES.txt, all item numbers in ITEMS.txt.
-Players need MDZ+ Unity 3.0.3 too.
+Players need MDZ+ Unity 3.0.3.1 too.
